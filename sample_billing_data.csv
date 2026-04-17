@@ -1,0 +1,9 @@
+revenue,date,status,payer,provider,cpt
+150.00,2026-04-01,Paid,Blue Cross,Dr. Smith,99213
+200.50,2026-04-02,Denied,Medicare,Dr. Adams,99214
+75.25,2026-04-03,Pending,Aetna,Dr. Smith,99212
+400.00,2026-04-04,Paid,Cigna,Dr. Clark,99215
+120.00,2026-04-05,Paid,Blue Shield,Dr. Adams,99213
+350.00,2026-04-06,Denied,Medicare,Dr. Smith,99204
+95.00,2026-04-07,Paid,UnitedHealth,Dr. Clark,99213
+210.00,2026-04-08,Paid,Aetna,Dr. Adams,99214
